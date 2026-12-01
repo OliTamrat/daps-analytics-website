@@ -29,7 +29,7 @@ just written down as a rule). Checkable claims there — gated products absent
 from the navbar, no key literal anywhere in the repo, ADR numbering — are
 graded against the code by `scripts/docs-truth.mjs` in CI.
 
-`CLAUDE.md` is the full operational briefing — design system, session
+`AGENTS.md` is the full operational briefing — design system, session
 history, the pre-launch checklist. Read it before touching the navbar,
 product visibility, or anything under `admin/`.
 

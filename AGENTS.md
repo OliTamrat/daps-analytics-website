@@ -69,7 +69,7 @@ Full-stack frontend website for **DAPS Analytics** (Data Analytics Processing So
 │       ├── daps-logo-full.svg   # Footer logo (full logo with tagline + green bar)
 │       └── daps-logo-original.svg  # Original with blue background (archived)
 │
-└── CLAUDE.md               # This file
+└── AGENTS.md               # This file
 ```
 
 ---

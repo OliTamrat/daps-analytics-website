@@ -492,7 +492,7 @@ daps-analytics-website/
 │   ├── DAPS_PROJECT_HANDOFF.md     ← This document
 │   └── ADMIN_OPERATIONS_GUIDE.md   ← Admin user guide
 │
-├── CLAUDE.md               ← Developer reference (AI workflow rules)
+├── AGENTS.md               ← Developer reference (AI workflow rules)
 ├── Project_Briefing.md     ← Technical briefing (domain, gates, tasks)
 ├── robots.txt
 └── sitemap.xml

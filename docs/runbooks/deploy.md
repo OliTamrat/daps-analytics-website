@@ -8,6 +8,6 @@ Env vars (Vercel dashboard): `RESEND_API_KEY`, `SUPABASE_URL`,
 `SUPABASE_ANON_KEY`, ElevenLabs key. `/api/config` returns 503 until the
 Supabase pair is set; pages degrade rather than break.
 
-Adding a page or article: the checklists live in CLAUDE.md (Development
+Adding a page or article: the checklists live in AGENTS.md (Development
 Notes) — the two rules people miss are removing any hardcoded `<nav>`
 (navbar.js injects it) and the hero-vs-scrollable background rule.

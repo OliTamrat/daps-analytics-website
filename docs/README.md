@@ -1,7 +1,7 @@
 # The knowledge base — OKM Phase 1
 
 Durable knowledge for the DAPS Analytics website, on the OKM taxonomy.
-CLAUDE.md remains the operational briefing (design system, session logs,
+AGENTS.md remains the operational briefing (design system, session logs,
 page inventory); this tree holds what must survive sessions, and
 `scripts/docs-truth.mjs` — run by this repo's first CI workflow — grades
 the claims that can be checked against the files themselves.

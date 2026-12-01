@@ -20,4 +20,4 @@ Visible UI says **"DAPS"**; the legal entity "DAPS Analytics / Olink
 Technologies Inc." stays in copyright/IP notices; "DAPS Analytics" stays
 in SEO titles and JSON-LD so search identity is preserved. Navbar and
 footer intentionally use the same logo file. Design tokens and hero
-sizing rules: CLAUDE.md's design-system section and `DESIGN_TOKENS.md`.
+sizing rules: AGENTS.md's design-system section and `DESIGN_TOKENS.md`.

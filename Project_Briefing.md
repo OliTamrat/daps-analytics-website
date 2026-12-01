@@ -126,7 +126,7 @@ vercel --prod --yes
 
 ---
 
-## Pending Tasks (from CLAUDE.md)
+## Pending Tasks (from AGENTS.md)
 | Task | Action needed |
 |------|--------------|
 | RESEND_API_KEY | Add to Vercel env vars → contact form will send emails |

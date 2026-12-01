@@ -16,5 +16,5 @@ invisible.
 ## Consequences
 One file updates all pages — including which products the dropdown shows
 (ADR-0003 leans on this). The gap rule is the site's most-repeated
-regression; it is written into CLAUDE.md, this ADR, and the add-a-page
+regression; it is written into AGENTS.md, this ADR, and the add-a-page
 runbook because it keeps being paid for.

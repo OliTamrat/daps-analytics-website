@@ -19,4 +19,4 @@ future "share this candidate" feature mints a signed URL; it never widens
 a policy.
 
 ## References
-`admin/schema.sql` (Careers block), CLAUDE.md security invariant.
+`admin/schema.sql` (Careers block), AGENTS.md security invariant.
